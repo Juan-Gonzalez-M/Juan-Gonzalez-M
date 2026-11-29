@@ -1,4 +1,4 @@
-# Juan Manuel González Masulli
+# Juan Manuel Gonzalez Masulli
 
 Head of the Real Sector Analysis Division, Economic Studies, Banco Central del Paraguay.
 
