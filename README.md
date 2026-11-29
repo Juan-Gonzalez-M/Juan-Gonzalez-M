@@ -18,7 +18,7 @@ Earlier at the BCP (since 2017): Head of the Financial Stability Section (2024);
 
 MSc in Financial Economics (with Merit), University of Manchester (2022–2023); Licenciatura en Economía, Universidad Católica «Nuestra Señora de la Asunción» (2015–2020). Since 2024 I teach Introduction to Econometrics and Financial Economics and Banking in its economics degree.
 
-<!-- contact: Juan completa -->
+Contact: [96.g.juan@gmail.com](mailto:96.g.juan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/juan-manuel-gonzalez-masulli-272268138/)
 
 ---
 
