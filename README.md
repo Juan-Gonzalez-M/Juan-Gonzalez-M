@@ -6,11 +6,12 @@ I work on applied macroeconomics and financial economics with a focus on Paragua
 
 ## Selected work
 
+- [**paraguay-climate-inflation**](https://github.com/Juan-Gonzalez-M/paraguay-climate-inflation): *Does Climate Information Improve Inflation Risk Forecasts? Evidence and Limits from Paraguay.* Working Paper, slides and replication package. Adding El Niño and national climate indicators does not systematically improve forecasts of the risk of high inflation; the paper shows what the published data can and cannot settle.
 - [**paraguay-macro-database**](https://github.com/Juan-Gonzalez-M/paraguay-macro-database): a reproducible pipeline that turns official Paraguayan macroeconomic and financial publications from 50 registered sources (BCP, MEF, INE, IMF) into a versioned DuckDB database, with every value traceable to its source file. Code and documentation only; users supply the publications.
 - [**paraguay-research-agenda**](https://github.com/Juan-Gonzalez-M/paraguay-research-agenda): the research agenda in six themes, with the question, method and status of each line of work.
 - [**paraguay-agri-index-insurance**](https://github.com/Juan-Gonzalez-M/paraguay-agri-index-insurance): a retrospective backtest of rainfall, vegetation and combined index contracts for soybean losses on departmental data (evaluation seasons 2016/17–2024/25), with slides, a replication package and an independent verifier. A revision that tests how much the published yield series can distinguish is in progress.
 
-Working papers in progress: *How Much Does the Exchange Rate Move Credit Growth? Valuation Effects in Paraguay's Private Credit*; *Does Climate Information Improve Inflation Risk Forecasts? Evidence and Limits from Paraguay*.
+Working paper in progress: *How Much Does the Exchange Rate Move Credit Growth? Valuation Effects in Paraguay's Private Credit*.
 
 ## Background
 
