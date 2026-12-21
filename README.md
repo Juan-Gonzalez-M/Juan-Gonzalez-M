@@ -20,7 +20,7 @@ A versioned R and DuckDB pipeline that draws on official sources (BCP, MEF, INE,
 A retrospective forecast evaluation of whether El Niño and national climate indicators improve forecasts of the risk of high inflation, and of what essentially one high-inflation episode allows us to conclude.\
 [Paper](https://github.com/Juan-Gonzalez-M/paraguay-climate-inflation/blob/main/paper/note.pdf) · [Slides](https://github.com/Juan-Gonzalez-M/paraguay-climate-inflation/blob/main/slides/slides.pdf) · [Replication package](https://github.com/Juan-Gonzalez-M/paraguay-climate-inflation)
 
-**Further research** · Exchange-rate forecasting and external trade ([briefs](https://github.com/Juan-Gonzalez-M/paraguay-external-sector-research)), climate and soybean risk ([briefs](https://github.com/Juan-Gonzalez-M/paraguay-climate-agriculture-research)) and family remittances ([brief](https://github.com/Juan-Gonzalez-M/paraguay-fiscal-remittances-research)).\
+**Further research** · External trade ([briefs](https://github.com/Juan-Gonzalez-M/paraguay-external-sector-research)), climate and soybean risk ([briefs](https://github.com/Juan-Gonzalez-M/paraguay-climate-agriculture-research)) and family remittances ([brief](https://github.com/Juan-Gonzalez-M/paraguay-fiscal-remittances-research)).\
 [Full research agenda](https://github.com/Juan-Gonzalez-M/paraguay-research-agenda)
 
 ## Background
